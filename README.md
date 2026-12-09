@@ -1,7 +1,7 @@
 # Record-Histogram processing
 
-## Name : ASHFAK N
-## Reg No : 212225230022
+## Name : MOHAMMED JASITH J
+## Reg No : 212225230180
 
 
 
