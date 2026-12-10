@@ -75,10 +75,10 @@ Display original color image, histogram, enhanced image, and enhanced histogram 
 ## Program
 
 ### Developed By:
-**Name:** ASHFAK N  
+**Name:** MOHAMMED JASITH J
 
 ### Register No:
-212225230022
+212225230180
 
 ```python
 import cv2
@@ -88,7 +88,7 @@ import matplotlib.pyplot as plt
 
 ```python
 
-img = cv2.imread('ASHFAK.png', cv2.IMREAD_GRAYSCALE)
+img = cv2.imread('jasith.jpeg.jpeg', cv2.IMREAD_GRAYSCALE)
 ```
 
 
@@ -123,7 +123,7 @@ plt.show()
 
 ```python
 
-img = cv2.imread('ASHFAK.png', cv2.IMREAD_COLOR)
+img = cv2.imread('jasith.jpeg.jpeg', cv2.IMREAD_COLOR)
 img_hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
 img_hsv[:,:,2] = cv2.equalizeHist(img_hsv[:, :, 2])
 img_eq = cv2.cvtColor(img_hsv, cv2.COLOR_HSV2BGR)
